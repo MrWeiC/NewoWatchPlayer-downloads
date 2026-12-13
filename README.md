@@ -1,9 +1,19 @@
-# WatchPlayer downloads
+# NewoWatchPlayer Connector
 
-Installers for the WatchPlayer home program, which shares a folder of audio on a home computer
-with a child's Apple Watch.
+[Download the Connector](https://github.com/MrWeiC/NewoWatchPlayer-downloads/releases) · [Setup guide](https://newo.chenacademy.org/setup) · [Parent dashboard](https://newo.chenacademy.org/dashboard)
 
-Installers are published under [Releases](../../releases). None have been published yet.
+Share stories and music from your home computer with a child’s Apple Watch. The Connector runs on the computer. The watch app is distributed separately.
 
-简体中文：这里发布 WatchPlayer 电脑端程序的安装包，它把家里电脑上的音频文件夹分享给孩子的
-Apple Watch。安装包会发布在 [Releases](../../releases) 页面，目前尚未发布。
+**Linux 0.2.1** is available for Debian and Ubuntu with systemd. Choose the amd64 package for Intel or AMD PCs, or arm64 for 64-bit ARM. Use the attached `.deb` file. GitHub’s automatic source archives contain documentation only. Mac and Windows installers are not yet available.
+
+## 简体中文
+
+[下载安装包](https://github.com/MrWeiC/NewoWatchPlayer-downloads/releases) · [设置指南](https://newo.chenacademy.org/setup) · [家长控制面板](https://newo.chenacademy.org/dashboard)
+
+把家里电脑上的故事和音乐分享给孩子的 Apple Watch。连接器安装在电脑上，手表应用单独提供。
+
+**Linux 0.2.1** 适用于使用 systemd 的 Debian 和 Ubuntu。Intel 或 AMD 电脑请选择 amd64，64 位 ARM 设备请选择 arm64。请下载以 `.deb` 结尾的安装包。GitHub 自动生成的源码压缩包只包含说明文档。Mac 和 Windows 安装包尚未发布。
+
+[Support · 联系支持](mailto:support@chenacademy.org)
+
+© 2026 Chen Academy
